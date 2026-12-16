@@ -1,30 +1,14 @@
 ![AlexPyD · Servidores, redes y Linux](homelab.svg)
 
-Desde España, monto y mantengo mi propio **homelab**. Me gusta trastear con Linux y entender cómo se conectan los servicios que uso en casa.
+Soy **Alejandro**, de España. En mi homelab trasteo con Linux, monto servidores de juegos y automatizo tareas de casa.
 
-### Dentro del homelab
+![Homelab · Proxmox, TrueNAS, Home Assistant y Pterodactyl. Uso habitual · Python, Linux, Raspberry Pi, Bash, Git, Nginx, HTML y CSS. Aprendiendo · Node.js, JavaScript, TypeScript, Arduino y Docker.](stack.svg)
 
-| Servicio | Para qué lo uso |
-| :--- | :--- |
-| **Proxmox** | Crear y gestionar máquinas virtuales |
-| **TrueNAS** | Centralizar el almacenamiento en red |
-| **Home Assistant** | Automatizar tareas en casa |
-| **Pterodactyl** | Administrar servidores de juegos |
+[![UmbralLogin · Plugin de verificación para Minecraft en Java y Paper](umbral.svg)](https://github.com/AlexPyD/UmbralLogin)
 
-### Herramientas
-
-**Uso habitualmente**  
-`Python` `Linux` `Raspberry Pi` `Bash` `Git` `Nginx` `HTML` `CSS`
-
-**Estoy aprendiendo**  
-`Node.js` `JavaScript` `TypeScript` `Arduino` `Docker`
-
-### Proyecto destacado
-
-[**UmbralLogin ↗**](https://github.com/AlexPyD/UmbralLogin) · `Java` `Paper`  
-Plugin de Minecraft que verifica a los jugadores antes de que entren al mundo.
-
----
-
-[Correo](mailto:hola@407studio.es) · [Discord](https://discord.com/users/1119341315235254432) · [GitHub](https://github.com/AlexPyD) · [Repositorios ↗](https://github.com/AlexPyD?tab=repositories)
-
+<p align="center">
+  <a href="mailto:hola@407studio.es"><img width="138" src="Correo.svg" alt="Correo"/></a>
+  <a href="https://discord.com/users/1119341315235254432"><img width="138" src="Discord.svg" alt="Discord"/></a>
+  <a href="https://github.com/AlexPyD"><img width="138" src="GitHub.svg" alt="GitHub"/></a>
+  <a href="https://github.com/AlexPyD?tab=repositories"><img width="138" src="Repositorios.svg" alt="Repositorios"/></a>
+</p>
