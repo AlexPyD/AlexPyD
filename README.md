@@ -27,3 +27,4 @@ Plugin de Minecraft que verifica a los jugadores antes de que entren al mundo.
 ---
 
 [Correo](mailto:hola@407studio.es) · [Discord](https://discord.com/users/1119341315235254432) · [GitHub](https://github.com/AlexPyD) · [Repositorios ↗](https://github.com/AlexPyD?tab=repositories)
+
